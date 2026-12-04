@@ -1,0 +1,3 @@
+- insert:
+    - id: launch-at-login
+      name: dsh-launch-at-login

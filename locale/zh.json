@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "开机自启",
+    "description": "在设置里一键开关 DeepSeek Harness 桌面版（Windows）的登录自启：写/删当前用户注册表 Run 键，并提供 autostart_manage 工具。"
+  }
+}

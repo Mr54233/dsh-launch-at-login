@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Launch at login",
+    "description": "Toggle DeepSeek Harness Desktop launch-on-login (Windows) from Settings: writes or removes the current-user registry Run entry, plus an autostart_manage agent tool."
+  }
+}

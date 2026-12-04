@@ -1,0 +1,54 @@
+{
+  "name": "dsh-launch-at-login",
+  "version": "1.0.0",
+  "description": "DSH Desktop 登录自启动：设置里一键开关 Windows 当前用户的开机自启（注册表 Run 键），并提供 autostart_manage 工具。 / Manage DeepSeek Harness Desktop launch-on-login on Windows from Settings, plus an agent tool.",
+  "icon": "icon.svg",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "launch-at-login",
+    "autostart",
+    "windows"
+  ],
+  "engines": {
+    "dsh": ">=0.2.3-alpha.3"
+  },
+  "os": [
+    "win32"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mr54233/dsh-launch-at-login.git"
+  },
+  "homepage": "https://github.com/Mr54233/dsh-launch-at-login#readme",
+  "bugs": {
+    "url": "https://github.com/Mr54233/dsh-launch-at-login/issues"
+  }
+}
