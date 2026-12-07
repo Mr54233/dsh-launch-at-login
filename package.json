@@ -1,10 +1,13 @@
 {
   "name": "dsh-launch-at-login",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "DSH Desktop 登录自启动：设置里一键开关 Windows 当前用户的开机自启（注册表 Run 键），并提供 autostart_manage 工具。 / Manage DeepSeek Harness Desktop launch-on-login on Windows from Settings, plus an agent tool.",
   "icon": "icon.svg",
   "license": "MIT",
   "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
   "main": "lib/index.js",
   "exports": {
     ".": "./lib/index.js",
